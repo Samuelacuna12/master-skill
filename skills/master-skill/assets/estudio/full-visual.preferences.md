@@ -1,0 +1,7 @@
+- Antes de cada video, preguntar primero para qué es y para quién (objetivo y público). No empezar el guion sin esa respuesta.
+- Duración objetivo: 60 segundos. Cuando encaje, abrir con la promesa «En 60 segundos te muestro/enseño [resultado concreto]» y demostrarla dentro del minuto.
+- Tres hooks en la apertura: primera frase hablada, acción visual desde el primer cuadro y texto corto en pantalla. Los tres apuntan a la misma curiosidad y cada uno aporta algo distinto. Preparar tres variantes completas de apertura para los guiones.
+- Dar mucho más dinamismo desde el primer segundo. Planificar un cambio visual o una animación por segundo, alternando entre pantalla completa, pantalla dividida, primer plano y acercamiento a los detalles según avance la historia.
+- Escribir siempre con bucles. Abrir la pregunta principal, cerrar una curiosidad pronto y abrir la siguiente con dos reenganches dentro del minuto. Resolver la promesa principal al final.
+- Para esta serie de reels, mantener la voz de Fernando Martínez (Rapid, Persuasive) con Eleven v4, como en el reel de contraentrega.
+- Para reels de ecommerce con la referencia Hotspot 10X, usar composición por capas, interfaces que reaccionan a la voz, y cambios de plano ligados a cada acción. Subtítulos arriba con énfasis naranja selectivo y ancho estable. Mantener transiciones continuas entre pruebas.

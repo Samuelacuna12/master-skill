@@ -1,0 +1,54 @@
+== hook | ground: dark
+#: emphasized
+Si tu tienda tiene / este *botón,*
+*quítalo* ya.
+A otra le costaba
+trescientos *millones* / de dólares
+al *año.*
+#: quickly
+Y te voy a enseñar / *cuál* es
+en sesenta *segundos.*
+== pantalla | ground: dark
+#: curious
+Mira lo que *pasaba.*
+El cliente llenaba / el *carrito,*
+iba a *pagar*
+y le salía / una *pantalla:*
+inicia sesión / o *regístrate.*
+Ahí se iban / *tres* tipos de clientes.
+Y del *tercero*
+nadie se había / dado *cuenta.*
+== tipos | ground: dark
+#: quickly
+Uno: el que compraba / por *primera* vez.
+No quería crear / una *cuenta,*
+quería su *producto.*
+#: quickly
+Dos: el que ya / tenía *cuenta,*
+pero no se acordaba / de la *clave.*
+== tercero | ground: dark
+#: curious
+Y tres, del que nadie / se había dado *cuenta:*
+el que pedía / *recuperar* la clave.
+Eran ciento sesenta *mil* / al día,
+y *tres* de cada cuatro
+no terminaban / la *compra.*
+== truco | ground: dark
+#: impressed
+Y ahí está el *truco.*
+Cambiaron *registrarse*
+por *continuar.*
+Y compró un
+cuarenta y *cinco* por ciento
+más de *gente.*
+== remate | ground: dark
+#: emphasized
+Ya *pagaste*
+por traer / a ese *cliente.*
+No le cierres / la *puerta*
+en la *caja.*
+== cierre | ground: dark
+#: quickly
+Mándaselo a esa *tienda*
+que te hace *registrarte*
+para comprar / y dile…

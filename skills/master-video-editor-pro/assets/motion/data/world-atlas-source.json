@@ -1,0 +1,9 @@
+{
+  "project": "https://github.com/topojson/world-atlas",
+  "readme": "https://github.com/topojson/world-atlas/blob/master/README.md?plain=1",
+  "observed_download_url": "https://cdn.jsdelivr.net/npm/world-atlas@2/land-110m.json",
+  "package_version": "2.0.2",
+  "dataset_origin": "Natural Earth4.1.0 land boundaries,1:110m, redistributed as TopoJSON",
+  "bytes": 55207,
+  "sha256": "ead5f68119c49a9250902e7da303bcb209341bbb8fefe7369a439b48b704658a"
+}

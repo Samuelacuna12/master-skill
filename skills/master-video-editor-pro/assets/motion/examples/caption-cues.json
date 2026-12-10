@@ -1,0 +1,26 @@
+{
+  "duration": 3.2,
+  "corrections": [],
+  "cues": [
+    {
+      "id": "example-01",
+      "start": 0.4,
+      "end": 3.0,
+      "x": 118,
+      "y": 1324,
+      "align": "left",
+      "bodySize": 78,
+      "emphasisSize": 124,
+      "lines": [
+        { "wordIndices": [0, 1, 2], "style": "body" },
+        { "wordIndices": [3], "style": "emphasis" }
+      ],
+      "words": [
+        { "text": "Todo", "start": 0.4, "end": 0.68, "sourceWordIndex": 0 },
+        { "text": "empieza", "start": 0.68, "end": 1.08, "sourceWordIndex": 1 },
+        { "text": "con", "start": 1.08, "end": 1.34, "sourceWordIndex": 2 },
+        { "text": "claridad.", "start": 1.34, "end": 2.22, "sourceWordIndex": 3 }
+      ]
+    }
+  ]
+}

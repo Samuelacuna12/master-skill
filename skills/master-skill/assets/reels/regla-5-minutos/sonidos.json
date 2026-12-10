@@ -1,0 +1,53 @@
+[
+  { "escena": "hook", "palabra": "Acabas", "nth": 1, "ajuste": -0.07, "sonido": "notificacion", "fuerza": 0.91 },
+  { "escena": "hook", "palabra": "perder", "nth": 1, "ajuste": -0.08, "sonido": "zoom-rapido", "fuerza": 0.59 },
+  { "escena": "hook", "palabra": "venta", "nth": 1, "ajuste": -0.07, "sonido": "golpe", "fuerza": 0.97 },
+  { "escena": "hook", "palabra": "cinco", "nth": 1, "ajuste": -0.07, "sonido": "tecla", "fuerza": 0.6 },
+  { "escena": "hook", "palabra": "contestaste", "nth": 1, "ajuste": -0.08, "sonido": "golpe-cine", "fuerza": 1.08 },
+  { "escena": "hook", "palabra": "regla", "nth": 1, "ajuste": -0.01, "sonido": "clic", "fuerza": 0.74 },
+  { "escena": "hook", "palabra": "sesenta", "nth": 1, "ajuste": -0.11, "sonido": "ping", "fuerza": 0.63 },
+  { "escena": "hook", "palabra": "segundos", "nth": 1, "ajuste": -0.04, "sonido": "zoom-fuerte", "fuerza": 0.86 },
+
+  { "escena": "reloj", "palabra": "escriben", "nth": 1, "ajuste": -0.08, "sonido": "pop", "fuerza": 0.7 },
+  { "escena": "reloj", "palabra": "celular", "nth": 1, "ajuste": -0.06, "sonido": "notificacion", "fuerza": 0.57 },
+  { "escena": "reloj", "palabra": "ganas", "nth": 1, "ajuste": -0.08, "sonido": "brillo", "fuerza": 0.77 },
+  { "escena": "reloj", "palabra": "empieza", "nth": 1, "ajuste": -0.08, "sonido": "tecla", "fuerza": 0.53 },
+  { "escena": "reloj", "palabra": "reloj", "nth": 1, "ajuste": -0.08, "sonido": "clic", "fuerza": 0.62 },
+
+  { "escena": "minutos", "palabra": "uno", "nth": 1, "ajuste": -0.08, "sonido": "golpe", "fuerza": 0.9 },
+  { "escena": "minutos", "palabra": "producto", "nth": 1, "ajuste": -0.07, "sonido": "pop", "fuerza": 0.55 },
+  { "escena": "minutos", "palabra": "Aquí", "nth": 1, "ajuste": -0.08, "sonido": "zoom", "fuerza": 0.54 },
+  { "escena": "minutos", "palabra": "compra", "nth": 1, "ajuste": -0.08, "sonido": "brillo", "fuerza": 0.62 },
+  { "escena": "minutos", "palabra": "tres", "nth": 1, "ajuste": -0.08, "sonido": "golpe-cine", "fuerza": 0.83 },
+  { "escena": "minutos", "palabra": "otra", "nth": 1, "ajuste": -0.08, "sonido": "paso", "fuerza": 0.72 },
+  { "escena": "minutos", "palabra": "compitiendo", "nth": 1, "ajuste": -0.08, "sonido": "golpe-grave", "fuerza": 0.96 },
+  { "escena": "minutos", "palabra": "cinco", "nth": 1, "ajuste": -0.02, "sonido": "zoom-fuerte", "fuerza": 0.86 },
+  { "escena": "minutos", "palabra": "chat", "nth": 1, "ajuste": -0.07, "sonido": "clic", "fuerza": 0.69 },
+  { "escena": "minutos", "palabra": "enfriaron", "nth": 1, "ajuste": -0.08, "sonido": "error", "fuerza": 0.63 },
+
+  { "escena": "mediahora", "palabra": "media", "nth": 1, "ajuste": -0.08, "sonido": "zoom-rapido", "fuerza": 0.68 },
+  { "escena": "mediahora", "palabra": "nadie", "nth": 1, "ajuste": -0.08, "sonido": "paso", "fuerza": 0.53 },
+  { "escena": "mediahora", "palabra": "veintiuna", "nth": 1, "ajuste": -0.08, "sonido": "golpe", "fuerza": 0.95 },
+  { "escena": "mediahora", "palabra": "menos", "nth": 1, "ajuste": 0.28, "sonido": "pop", "fuerza": 0.66 },
+  { "escena": "mediahora", "palabra": "avance", "nth": 1, "ajuste": -0.09, "sonido": "tecla", "fuerza": 0.72 },
+
+  { "escena": "truco", "palabra": "truco", "nth": 1, "ajuste": -0.08, "sonido": "golpe-cine", "fuerza": 1.04 },
+  { "escena": "truco", "palabra": "no", "nth": 1, "ajuste": -0.08, "sonido": "zoom-fuerte", "fuerza": 0.58 },
+  { "escena": "truco", "palabra": "cerrar", "nth": 1, "ajuste": -0.08, "sonido": "error", "fuerza": 0.56 },
+  { "escena": "truco", "palabra": "contestar", "nth": 1, "ajuste": -0.16, "sonido": "escribir", "fuerza": 0.7 },
+  { "escena": "truco", "palabra": "pregunta", "nth": 1, "ajuste": -0.06, "sonido": "tecla", "fuerza": 0.51 },
+  { "escena": "truco", "palabra": "ciudad", "nth": 1, "ajuste": -0.08, "sonido": "zoom", "fuerza": 0.7 },
+  { "escena": "truco", "palabra": "envío", "nth": 1, "ajuste": 0.07, "sonido": "paso", "fuerza": 0.71 },
+  { "escena": "truco", "palabra": "conversando", "nth": 1, "ajuste": -0.08, "sonido": "campana", "fuerza": 0.72 },
+
+  { "escena": "remate", "palabra": "pagaste", "nth": 1, "ajuste": -0.08, "sonido": "ping", "fuerza": 0.85 },
+  { "escena": "remate", "palabra": "escribiera", "nth": 1, "ajuste": -0.08, "sonido": "brillo", "fuerza": 0.57 },
+  { "escena": "remate", "palabra": "compre", "nth": 1, "ajuste": -0.08, "sonido": "zoom-rapido", "fuerza": 0.67 },
+  { "escena": "remate", "palabra": "primero", "nth": 1, "ajuste": -0.08, "sonido": "golpe-grave", "fuerza": 0.86 },
+
+  { "escena": "cierre", "palabra": "video", "nth": 1, "ajuste": -0.06, "sonido": "camara", "fuerza": 0.6 },
+  { "escena": "cierre", "palabra": "contesta", "nth": 1, "ajuste": -0.08, "sonido": "clic", "fuerza": 0.65 },
+  { "escena": "cierre", "palabra": "mensajes", "nth": 1, "ajuste": -0.07, "sonido": "paso", "fuerza": 0.77 },
+  { "escena": "cierre", "palabra": "tienda", "nth": 1, "ajuste": -0.08, "sonido": "pop", "fuerza": 0.58 },
+  { "escena": "cierre", "palabra": "dile", "nth": 1, "ajuste": 0.24, "sonido": "clic-suave", "fuerza": 0.58 }
+]

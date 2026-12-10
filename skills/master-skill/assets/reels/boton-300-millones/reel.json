@@ -1,0 +1,41 @@
+{
+  "voice": {
+    "id": "dlGxemPxFMTY7iXagmOj",
+    "name": "Fernando Martínez - Rapid, Persuasive",
+    "model": "eleven_v4",
+    "speed": 1.0,
+    "stability": 0.5,
+    "similarity": 0.75,
+    "style": 0.0
+  },
+  "theme": {
+    "motion": "measured",
+    "caption": {
+      "leadMs": 80
+    },
+    "marker": {
+      "color": "#FF7A1A",
+      "fill": 0.16
+    },
+    "grounds": {
+      "dark": {
+        "bg": "#0C0A09",
+        "grid": "rgba(255,170,110,0.018)",
+        "card": "#17130F",
+        "hairline": "#2C241D",
+        "spoken": "#6E6660",
+        "dim": "#8F857C"
+      }
+    },
+    "roles": {
+      "brand": "#FF7A1A",
+      "alarm": "#F0443A",
+      "positive": "#3DDC84",
+      "ok": "#FFB15C",
+      "link": "#FF7A1A"
+    }
+  },
+  "chrome": {
+    "type": "none"
+  }
+}
